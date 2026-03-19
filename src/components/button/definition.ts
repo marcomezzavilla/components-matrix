@@ -2,7 +2,7 @@ export const button = {
   template: `
     <button data-element="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-sm text-sm font-medium transition-colors border whitespace-nowrap font-display">
       <span data-element="label">Click me</span>
-      <img data-element="spinner" data-render="false" class="size-3 animate-spin" src="/src/components/button/assets/spinner.svg" alt="" />
+      <img data-element="spinner" data-render="false" class="size-3 animate-spin" src="/assets/button/spinner.svg" alt="" />
     </button>
   `,
 
@@ -25,7 +25,7 @@ export const button = {
       loading: {
         buttonClass:
           'bg-black text-white border-transparent pointer-events-none opacity-45',
-        spinnerSrc: '/src/components/button/assets/spinner-white.svg',
+        spinnerSrc: '/assets/button/spinner-white.svg',
         spinnerAttr: { 'data-render': 'true' },
       },
     },

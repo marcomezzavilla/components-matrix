@@ -2,12 +2,12 @@ export const selector = {
   template: `
     <div data-element="root" class="flex flex-col gap-1 max-w-96 w-full font-display">
       <div data-element="box" class="flex items-center gap-3 rounded-sm px-4 py-3 transition-colors shadow-lg">
-        <img data-element="icon" class="size-8 shrink-0 rounded-sm" src="/src/components/selector/assets/icon.svg" alt="" />
+        <img data-element="icon" class="size-8 shrink-0 rounded-sm" src="/assets/selector/icon.svg" alt="" />
         <div class="flex flex-col min-w-0 flex-1">
           <p data-element="label" class="text-sm font-semibold text-black">Label</p>
           <p data-element="description" class="text-xs text-gray-600">Lorem</p>
         </div>
-        <img data-element="chevron" class="size-4 shrink-0" src="/src/components/selector/assets/chevron-right.svg" alt="" />
+        <img data-element="chevron" class="size-4 shrink-0" src="/assets/selector/chevron-right.svg" alt="" />
       </div>
       <p data-element="help" class="px-1 text-xs" data-render="false"></p>
     </div>
