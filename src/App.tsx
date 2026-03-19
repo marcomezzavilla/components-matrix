@@ -38,7 +38,7 @@ export function App() {
           ))}
         </div>
         <a
-          href=""
+          href="https://github.com/marcomezzavilla/components-matrix"
           target="_blank"
           className="flex items-center gap-1.5 text-sm font-medium"
         >
