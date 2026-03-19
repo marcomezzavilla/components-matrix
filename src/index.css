@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'PolySans';
+  src: url('./fonts/PolySansTrial-Neutral.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'PolySans';
+  src: url('./fonts/PolySansTrial-NeutralItalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'PolySans';
+  src: url('./fonts/PolySansTrial-Median.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'PolySans';
+  src: url('./fonts/PolySansTrial-MedianItalic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@theme {
+  /* Neutrals */
+  --color-black: #050505;
+  --color-white: #ffffff;
+  --color-gray-50: #f5f5f5;
+  --color-gray-100: #e8e8e8;
+  --color-gray-300: #cccccc;
+  --color-gray-500: #8f8f8f;
+  --color-gray-600: #616161;
+
+  /* Blueberry */
+  --color-blueberry-50: #c6e6fb;
+  --color-blueberry-100: #9bc5ea;
+  --color-blueberry-800: #71a5e0;
+  --color-blueberry-900: #3275c4;
+
+  /* Success */
+  --color-success-50: #e6ffe4;
+  --color-success-800: #2bad5f;
+  --color-success-1000: #0f7a3d;
+
+  /* Warning */
+  --color-warning-50: #fff2d9;
+  --color-warning-800: #dc9433;
+  --color-warning-1000: #b04e10;
+
+  /* Error */
+  --color-error-50: #ffe8e8;
+  --color-error-800: #e04545;
+  --color-error-1000: #b81818;
+
+  /* Mint */
+  --color-mint-800: #66c8c8;
+
+  /* Typography — override Tailwind defaults */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'PolySans', system-ui, sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  @apply bg-gray-50 font-sans text-black antialiased;
+}
