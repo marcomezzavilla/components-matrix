@@ -18,6 +18,15 @@ export default function RationalePage() {
     <div
       className={`mx-auto max-w-6xl items-start gap-8 space-y-10 lg:grid lg:grid-cols-2 [&_code]:rounded [&_code]:bg-gray-100 [&_code]:px-1 [&_code]:py-0.5 [&_code]:text-xs [&_h3]:text-sm [&_h3]:font-semibold [&_li]:text-sm [&_ol]:list-inside [&_ol]:list-decimal [&_p]:text-sm [&_pre]:overflow-x-auto [&_pre]:rounded-sm [&_pre]:bg-gray-100 [&_pre]:px-4 [&_pre]:py-3 [&_pre]:text-xs [&_pre]:leading-relaxed [&_ul]:list-inside [&_ul]:list-disc`}
     >
+      <aside className="sticky top-16 order-1 space-y-2 rounded-3xl bg-white px-6 py-5 shadow-2xl lg:top-24 lg:order-2">
+        <h1 className="text-2xl font-semibold">Workflow</h1>
+        <p>
+          How this experimental mini-project turns Figma designs into validated
+          React components, with an intermediate step that makes review easier
+          and AI assistance more consistent.
+        </p>
+      </aside>
+
       <div className="max-w-2xl space-y-10">
         <header>
           <h1 className="text-2xl font-semibold">Rationale</h1>
@@ -201,15 +210,6 @@ export default function RationalePage() {
           </p>
         </Section>
       </div>
-
-      <aside className="sticky top-16 space-y-2 rounded-3xl bg-white px-6 py-5 shadow-2xl lg:top-24">
-        <h1 className="text-2xl font-semibold">Workflow</h1>
-        <p>
-          How this experimental mini-project turns Figma designs into validated
-          React components, with an intermediate step that makes review easier
-          and AI assistance more consistent.
-        </p>
-      </aside>
     </div>
   )
 }

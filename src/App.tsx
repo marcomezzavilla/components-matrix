@@ -19,11 +19,11 @@ export function App() {
 
   return (
     <>
-      <nav className="sticky top-0 z-20 flex items-center justify-between gap-8 bg-white px-6 py-3">
+      <nav className="sticky top-0 z-20 flex items-center justify-between gap-8 bg-white px-[4vw] py-3">
         <div className="flex items-center gap-4">
           <button
             onClick={() => setPage('playground')}
-            className={`cursor-pointer text-sm font-medium ${page === 'playground' ? 'text-black' : 'text-gray-500'}`}
+            className={`cursor-pointer text-xs font-medium sm:text-sm ${page === 'playground' ? 'text-black' : 'text-gray-500'}`}
           >
             Playground
           </button>
@@ -31,7 +31,7 @@ export function App() {
             <button
               key={p.id}
               onClick={() => setPage(p.id)}
-              className={`cursor-pointer text-sm font-medium ${page === p.id ? 'text-black' : 'text-gray-500'}`}
+              className={`cursor-pointer text-xs font-medium sm:text-sm ${page === p.id ? 'text-black' : 'text-gray-500'}`}
             >
               {p.title}
             </button>
@@ -40,10 +40,10 @@ export function App() {
         <a
           href="https://github.com/marcomezzavilla/components-matrix"
           target="_blank"
-          className="flex items-center gap-1.5 text-sm font-medium"
+          className="flex items-center gap-1.5 text-xs font-medium sm:text-sm"
         >
           <svg
-            className="size-5"
+            className="size-4 sm:size-5"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
             fill="currentColor"
